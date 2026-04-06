@@ -1,0 +1,336 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2026-03-26 00:16:43.453150",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "customer",
+  "column_break_mjxb",
+  "description",
+  "warehouse",
+  "column_break_afml",
+  "due_date",
+  "payment_status",
+  "column_break_gkjx",
+  "posting_date",
+  "posting_time",
+  "section_break_rzjh",
+  "items",
+  "section_break_etwa",
+  "column_break_qjst",
+  "discount_type",
+  "column_break_oapi",
+  "sub_total",
+  "discount_pct",
+  "tax_amount",
+  "grand_total",
+  "section_break_bdlq",
+  "remarks",
+  "cashier",
+  "payment_tab",
+  "account",
+  "paid_amount",
+  "outstanding_amount",
+  "hidden_tab",
+  "status",
+  "creation_type",
+  "company",
+  "column_break_pfbo",
+  "payment_mode",
+  "store",
+  "section_break_yvsc",
+  "custom_pos_sale",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Naming Series",
+   "options": "SINV.-.YY.-.MM.-.",
+   "print_hide": 1,
+   "report_hide": 1
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Autocomplete",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Walk In Customer",
+   "placeholder": "Customer Name"
+  },
+  {
+   "fieldname": "column_break_afml",
+   "fieldtype": "Column Break"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_bdlq",
+   "fieldtype": "Section Break",
+   "label": "Notes"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Note",
+   "max_height": "90px",
+   "placeholder": "Any Remarks here..."
+  },
+  {
+   "fieldname": "column_break_mjxb",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_rzjh",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "items",
+   "fieldtype": "Table",
+   "label": "Bill Items",
+   "options": "Sales Invoice Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_etwa",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "column_break_qjst",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "column_break_oapi",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sub_total",
+   "fieldtype": "Currency",
+   "label": "Sub Total",
+   "placeholder": "SubTotal",
+   "read_only": 1
+  },
+  {
+   "bold": 1,
+   "fieldname": "grand_total",
+   "fieldtype": "Currency",
+   "label": "Net Amount",
+   "placeholder": "Grand Total",
+   "print_hide_if_no_value": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_gkjx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "\nActive\nInactive\nDraft\nPending\nDue\nPartially paid\nPaid\nUnpaid\nCancelled\nClosed"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Data",
+   "label": "Description",
+   "max_height": "80px",
+   "placeholder": "Nature of the invoice.."
+  },
+  {
+   "fieldname": "due_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Due Date",
+   "placeholder": "Deadline"
+  },
+  {
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "Payment Status",
+   "options": "Draft\nPending\nDue\nPartially paid\nPaid\nUnpaid\nCancelled\nClosed"
+  },
+  {
+   "default": "Fixed",
+   "fieldname": "discount_type",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Discount Type",
+   "options": "Fixed\nPercentage",
+   "print_hide": 1,
+   "report_hide": 1
+  },
+  {
+   "fieldname": "hidden_tab",
+   "fieldtype": "Tab Break",
+   "hidden": 1,
+   "label": "Hidden"
+  },
+  {
+   "default": "Direct",
+   "fieldname": "creation_type",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Creation Type",
+   "options": "Direct\nPos",
+   "print_hide": 1,
+   "report_hide": 1
+  },
+  {
+   "default": "Wallet",
+   "fieldname": "payment_mode",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Payment Mode",
+   "print_hide": 1,
+   "report_hide": 1
+  },
+  {
+   "fieldname": "column_break_pfbo",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "store",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Store",
+   "print_hide": 1,
+   "report_hide": 1
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "warehouse",
+   "fieldtype": "Link",
+   "label": "Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "section_break_yvsc",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "custom_pos_sale",
+   "fieldtype": "Data",
+   "label": "Custom_pos_sale",
+   "print_hide": 1,
+   "report_hide": 1
+  },
+  {
+   "fieldname": "outstanding_amount",
+   "fieldtype": "Currency",
+   "label": "Outstanding Amount",
+   "print_hide": 1,
+   "report_hide": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "Posting Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "tax_amount",
+   "fieldtype": "Currency",
+   "label": "Tax Amount",
+   "read_only": 1
+  },
+  {
+   "default": "Now",
+   "fieldname": "posting_time",
+   "fieldtype": "Time",
+   "label": "Posting Time"
+  },
+  {
+   "fieldname": "discount_pct",
+   "fieldtype": "Currency",
+   "label": "Discount Pct",
+   "placeholder": "Discounted Amt",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cashier",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Cashier",
+   "options": "User",
+   "placeholder": "Registered by"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Sales Invoice",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "payment_tab",
+   "fieldtype": "Tab Break",
+   "label": "Payment"
+  },
+  {
+   "fieldname": "account",
+   "fieldtype": "Link",
+   "label": "Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "paid_amount",
+   "fieldtype": "Currency",
+   "label": "Paid Amount"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-04-02 23:24:40.437246",
+ "modified_by": "Administrator",
+ "module": "Cselling",
+ "name": "Sales Invoice",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "search_fields": "customer,description",
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "description"
+}

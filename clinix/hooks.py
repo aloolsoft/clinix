@@ -140,6 +140,36 @@ app_license = "mit"
 # 	}
 # }
 
+
+doc_events = {
+    # "Email Queue": {
+    #     "after_save": "clinix.controllers.email_hook.send_all_pending_emails"
+    # },
+
+      "Cash Receipt Voucher": {
+        "on_submit": "clinix.controllers.entries.crv_entry.on_submit_gl_entry",
+        # "on_cancel": "clinix.controllers.utils.on_cancel_document"
+    },
+
+        "Payment": {
+        "on_submit": "clinix.controllers.entries.update.on_submit_document",
+        "on_cancel": "clinix.controllers.entries.update.on_cancel_document"
+    },
+        "Journal Entry": {
+        "on_submit": "clinix.controllers.entries.je_entry.on_submit_gl_entry",
+        "on_cancel": "clinix.controllers.entries.je_entry.on_cancel_document"
+    },
+        "Payroll Order": {
+        "on_submit": "clinix.controllers.entries.payroll.create_payroll_ledger",
+        "on_cancel": "clinix.controllers.entries.payroll.on_cancel_document"
+    },
+    #     "Purchase Request": {
+    #     "on_update": "clinix.buying.doctype.purchase_request.purchase_request.after_workflow_action"
+    # }
+
+}
+
+
 # Scheduled Tasks
 # ---------------
 

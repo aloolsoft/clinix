@@ -1,1 +1,6 @@
 Clinix
+Csetup
+Cstock
+Cselling
+Caccounts
+Cbuying
